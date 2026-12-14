@@ -20,6 +20,28 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Forefathers' Wake",
+    year: "2026",
+    hackathon: "🇪🇺 Erasmus+ — Heritage in Video Games",
+    description: "Pikselowy roguelite w przeglądarce o nocy Dziadów, stworzony w tydzień w zespole w ramach programu Erasmus+.",
+    tags: ["TypeScript", "Phaser 4", "Vite", "Tailwind CSS", "Vitest", "Docker"],
+    images: [
+      "/portfolio/forefathers/title.png",
+      "/portfolio/forefathers/tavern.png",
+      "/portfolio/forefathers/forest-fight.png",
+      "/portfolio/forefathers/water-offering.png",
+      "/portfolio/forefathers/fields-fight.png",
+      "/portfolio/forefathers/cemetery.png",
+      "/portfolio/forefathers/codex.png",
+    ],
+    imgFit: "cover",
+    imgPos: "center",
+    links: [
+      { label: "GitHub", href: "https://github.com/Sierakk/forefathers-wake" },
+      { label: "Prezentacja (YouTube)", href: "https://youtu.be/AGibne40dBM" },
+    ],
+  },
+  {
     title: "AI Content Agent",
     year: "2026",
     hackathon: "🥇 I miejsce — Blazity Hackathon: AI for Content",

@@ -71,6 +71,7 @@ export const i18n = {
       label: "Portfolio",
       title: "Projekty",
       descriptions: [
+        "Pikselowy roguelite w przeglądarce o nocy Dziadów, stworzony w tydzień w zespole w ramach programu Erasmus+ (kurs Heritage in Video Games). Każda mechanika wynika ze źródeł etnograficznych, a kodeks w grze podaje cytaty. Odpowiadałem za świat gry: generator pięter z seedem, pokoje, stan runu, ogniska i nocne oświetlenie.",
         "Agent AI generujący spersonalizowane posty i wideo na podstawie historii profilu użytkownika. Dostosowuje treść do trendów, edytuje wideo i publikuje na Facebooku oraz Instagramie (Reels) przez Meta API.",
         "System CRM dla HRK Payroll Consulting automatyzujący cykl życia kontraktów, proces waloryzacji stawek i raportowanie KPI. Wdrożyłem od podstaw architekturę AI/RAG (Bielik 4.5B v3.0, pgvector, Ollama) do semantycznej analizy treści umów.",
         'Aplikacja do zmiany nawyków żywieniowych — zasada "12 miesięcy, 12 nawyków". AI licznik kalorii z analizą zdjęć. Grywalizacja i moduł rodzic-dziecko.',
@@ -186,6 +187,7 @@ export const i18n = {
       label: "Portfolio",
       title: "Projects",
       descriptions: [
+        "Pixel-art browser roguelite about the Polish Dziady (Forefathers' Eve) night, built in one week by a team as an Erasmus+ project (Heritage in Video Games course). Every mechanic comes from ethnographic sources, and the in-game codex cites them. I owned the game world: the seeded floor generator, rooms, run state, fire checkpoints and night lighting.",
         "AI agent generating personalized posts and videos based on user profile history. Adapts content to trends, edits the video, and publishes to Facebook and Instagram Reels via the Meta API.",
         "CRM system for HRK Payroll Consulting automating contract lifecycles, rate indexation, and KPI reporting. Developed the entire AI/RAG architecture (Bielik 4.5B v3.0, pgvector, Ollama) from scratch for semantic contract analysis.",
         'Habit-changing nutrition app — "12 months, 12 habits" principle. AI calorie counter with photo analysis. Gamification and parent-child module.',

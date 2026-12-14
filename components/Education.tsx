@@ -7,6 +7,17 @@ import CertificateModal from "./CertificateModal";
 
 const certifications = [
   {
+    title: "Oh My Hack 2026",
+    sub: {
+      pl: "Konferencja o cyberbezpieczeństwie: 49 wykładów, 9 godzin, 7 punktów CPE",
+      en: "Cybersecurity conference: 49 talks, 9 hours, 7 CPE points",
+    },
+    year: "2026",
+    issuer: "PROIDEA · Stadion Narodowy, Warszawa",
+    file: "/portfolio/ohmyhack-cert/ohmyhack-2026-certificate.pdf",
+    image: "/portfolio/ohmyhack-cert/ohmyhack-2026-certificate.png",
+  },
+  {
     title: "Eskadra Bielika",
     sub: {
       pl: "Warsztaty: Od modelu do systemu — Bielik w architekturach RAG",

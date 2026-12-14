@@ -128,7 +128,7 @@ export default function CertificateModal({
             </a>
             <a
               href={pdfUrl}
-              download="Certificate_Kacper_Kleczaj_Bielik.pdf"
+              download={pdfUrl.split("/").pop()}
               className="px-4 py-2 rounded font-medium transition-all duration-150 text-xs flex items-center gap-1.5 hover:text-white hover:border-white/20 active:scale-95"
               style={{
                 background: "var(--bg-3)",
