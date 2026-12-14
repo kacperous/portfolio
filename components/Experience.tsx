@@ -24,7 +24,7 @@ const experiences: Exp[] = [
     product: "LinkedIn",
     productUrl: "https://www.linkedin.com/company/31239/",
     current: true,
-    tags: [],
+    tags: ["FastAPI", "Python", "Alembic", "PyTest", "uv", "React", "TypeScript", "PostgreSQL", "AWS S3", "Signius"],
   },
   {
     period: { pl: "Lipiec 2026 — Październik 2026", en: "July 2026 — October 2026" },
