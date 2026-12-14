@@ -24,6 +24,10 @@ export const i18n = {
       now: "TERAZ",
       items: [
         {
+          description: "Rozwój oprogramowania i automatyzacja procesów biznesowych w HRK S.A. Łódź, praca hybrydowa.",
+          points: [],
+        },
+        {
           description: "Rozwój aplikacji webowych i mobilnych dla klientów Digitay — od discovery i architektury, przez implementację, po wdrożenie produkcyjne. Główny produkt: Fluo — system do rejestracji czasu pracy i zarządzania zespołem.",
           points: [
             "Fluo: rejestracja czasu pracy, grafiki, urlopy i raportowanie kosztów projektów",
@@ -139,6 +143,10 @@ export const i18n = {
       title: "Work",
       now: "NOW",
       items: [
+        {
+          description: "Software development and business process automation at HRK S.A. Łódź, hybrid.",
+          points: [],
+        },
         {
           description: "Building web and mobile applications for Digitay clients — from discovery and architecture through implementation to production rollout. Flagship product: Fluo — a time tracking and team management platform.",
           points: [

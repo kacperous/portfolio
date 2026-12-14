@@ -3,14 +3,36 @@
 import { useLang } from "./LanguageSwitcher";
 import { i18n } from "@/lib/i18n";
 
-const experiences = [
+type Exp = {
+  period: { pl: string; en: string };
+  role: string | { pl: string; en: string };
+  company: string;
+  product?: string;
+  productUrl?: string;
+  current: boolean;
+  tags: string[];
+};
+
+const experiences: Exp[] = [
   {
-    period: { pl: "Lipiec 2026 — teraz", en: "July 2026 — now" },
+    period: { pl: "Październik 2026 — teraz", en: "October 2026 — now" },
+    role: {
+      pl: "Specjalista ds. rozwoju oprogramowania i automatyzacji procesów biznesowych",
+      en: "Software Development & Business Process Automation Specialist",
+    },
+    company: "HRK S.A.",
+    product: "LinkedIn",
+    productUrl: "https://www.linkedin.com/company/31239/",
+    current: true,
+    tags: [],
+  },
+  {
+    period: { pl: "Lipiec 2026 — Październik 2026", en: "July 2026 — October 2026" },
     role: "Software Developer",
     company: "Digitay",
     product: "Digitay.pl",
     productUrl: "https://digitay.pl/",
-    current: true,
+    current: false,
     tags: ["React Native", "Expo", "TypeScript", "Next.js", "Node.js", "REST API", "PostgreSQL", "CI/CD"],
   },
   {
@@ -74,7 +96,7 @@ export default function Experience() {
                   <div>
                     <div className="flex flex-wrap items-center gap-2.5 mb-1">
                       <h3 className="font-semibold" style={{ fontSize: "1.05rem", color: "var(--fg)" }}>
-                        {exp.role}
+                        {typeof exp.role === "string" ? exp.role : exp.role[lang]}
                       </h3>
                       {exp.current && (
                         <span className="flex items-center gap-1.5 px-2 py-0.5 rounded"
@@ -109,20 +131,20 @@ export default function Experience() {
                   {tx.description}
                 </p>
 
-                <ul className="mb-5 space-y-1.5">
+                {tx.points.length > 0 && <ul className="mb-5 space-y-1.5">
                   {tx.points.map((p, j) => (
                     <li key={j} className="flex items-start gap-2.5" style={{ fontSize: "0.87rem", color: "var(--fg-3)" }}>
                       <span style={{ color: "var(--accent)", marginTop: 5, flexShrink: 0, fontSize: "0.55rem" }}>▸</span>
                       {p}
                     </li>
                   ))}
-                </ul>
+                </ul>}
 
-                <div className="flex flex-wrap gap-1.5">
+                {exp.tags.length > 0 && <div className="flex flex-wrap gap-1.5">
                   {exp.tags.map(tag => (
                     <span key={tag} className="chip">{tag}</span>
                   ))}
-                </div>
+                </div>}
               </div>
             );
           })}
