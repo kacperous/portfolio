@@ -56,15 +56,6 @@ const experiences: Exp[] = [
     tags: ["Python", "FastAPI", "Web Scraping", "PostgreSQL", "Docker"],
   },
   {
-    period: { pl: "Maj 2025 — Marzec 2026", en: "May 2025 — March 2026" },
-    role: "Fullstack Developer",
-    company: "QuickPick",
-    product: "QuickPick",
-    productUrl: "https://quickpick.pl",
-    current: false,
-    tags: ["Django", "React", "TypeScript", "WordPress", "WooCommerce"],
-  },
-  {
     period: { pl: "Luty — Maj 2025", en: "February — May 2025" },
     role: "Junior Fullstack Developer",
     company: "GD SOFT",

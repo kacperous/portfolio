@@ -54,14 +54,6 @@ export const i18n = {
           ],
         },
         {
-          description: "Tworzenie aplikacji webowych i sklepów internetowych. Pełna odpowiedzialność za wdrożenie od analizy po utrzymanie.",
-          points: [
-            "Aplikacje webowe: Django + React/TypeScript",
-            "Sklepy: WordPress/WooCommerce",
-            "End-to-end: od analizy do produkcji",
-          ],
-        },
-        {
           description: "Aplikacje webowe w Spring Boot + React. Agile/Scrum.",
           points: [
             "Projektowanie backendu i frontendu",
@@ -171,14 +163,6 @@ export const i18n = {
             "Web scraping tools for public document retrieval",
             "Data validation and standardization",
             "Optimization for large-volume data processing",
-          ],
-        },
-        {
-          description: "Building web applications and e-commerce stores. Full ownership from analysis to maintenance.",
-          points: [
-            "Web apps: Django + React/TypeScript",
-            "Stores: WordPress/WooCommerce",
-            "End-to-end: from analysis to production",
           ],
         },
         {
