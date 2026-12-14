@@ -28,8 +28,7 @@ export const i18n = {
           points: [
             "Backend: FastAPI + Alembic (migracje) + PyTest (testy), zarządzanie zależnościami w uv",
             "Frontend: React + TypeScript, baza danych PostgreSQL",
-            "Integracja z Signius: podpisy kwalifikowane i elektroniczny obieg dokumentów",
-            "Przechowywanie dokumentów w S3 i automatyzacja procesów biznesowych",
+            "Integracje: Signius (podpisy kwalifikowane), AWS S3",
           ],
         },
         {
@@ -153,8 +152,7 @@ export const i18n = {
           points: [
             "Backend: FastAPI + Alembic (migrations) + PyTest (testing), dependencies managed with uv",
             "Frontend: React + TypeScript, PostgreSQL database",
-            "Signius integration: qualified electronic signatures and digital document flow",
-            "Document storage on S3 and business process automation",
+            "Integrations: Signius (qualified signatures), AWS S3",
           ],
         },
         {
