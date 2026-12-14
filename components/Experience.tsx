@@ -9,6 +9,7 @@ type Exp = {
   company: string;
   product?: string;
   productUrl?: string;
+  extraLinks?: { label: string; url: string }[];
   current: boolean;
   tags: string[];
 };
@@ -21,8 +22,9 @@ const experiences: Exp[] = [
       en: "Software Development & Business Process Automation Specialist",
     },
     company: "HRK S.A.",
-    product: "LinkedIn",
-    productUrl: "https://www.linkedin.com/company/31239/",
+    product: "hrk.pl",
+    productUrl: "https://www.hrk.pl/",
+    extraLinks: [{ label: "LinkedIn", url: "https://www.linkedin.com/company/31239/" }],
     current: true,
     tags: ["FastAPI", "Python", "Alembic", "PyTest", "uv", "React", "TypeScript", "PostgreSQL", "AWS S3", "Signius"],
   },
@@ -120,6 +122,18 @@ export default function Experience() {
                           </a>
                         </>
                       )}
+                      {exp.extraLinks?.map(l => (
+                        <span key={l.url} className="flex items-center gap-2">
+                          <span style={{ color: "var(--fg-3)" }}>·</span>
+                          <a href={l.url} target="_blank" rel="noopener noreferrer"
+                            style={{ fontFamily: "var(--font-jetbrains), Consolas, monospace", fontSize: "0.76rem", color: "var(--accent)" }}
+                            onMouseEnter={e => ((e.currentTarget as HTMLElement).style.opacity = "0.7")}
+                            onMouseLeave={e => ((e.currentTarget as HTMLElement).style.opacity = "1")}
+                          >
+                            {l.label} ↗
+                          </a>
+                        </span>
+                      ))}
                     </div>
                   </div>
                   <span style={{ fontFamily: "var(--font-jetbrains), Consolas, monospace", fontSize: "0.72rem", color: "var(--fg-3)", whiteSpace: "nowrap" }}>
