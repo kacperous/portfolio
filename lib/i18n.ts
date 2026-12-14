@@ -15,7 +15,7 @@ export const i18n = {
       stats: [
         { value: "5", label: "hackathony '25–'26" },
         { value: "3×", label: "1. miejsce" },
-        { value: "1.5", label: "roku doświadczenia" },
+        { value: "~2", label: "lata doświadczenia" },
       ],
     },
     experience: {
@@ -119,7 +119,7 @@ export const i18n = {
       stats: [
         { value: "5", label: "hackathons '25–'26" },
         { value: "3×", label: "1st place" },
-        { value: "1.5", label: "year of experience" },
+        { value: "~2", label: "years of experience" },
       ],
     },
     experience: {
