@@ -55,15 +55,6 @@ const experiences: Exp[] = [
     current: false,
     tags: ["Python", "FastAPI", "Web Scraping", "PostgreSQL", "Docker"],
   },
-  {
-    period: { pl: "Luty — Maj 2025", en: "February — May 2025" },
-    role: "Junior Fullstack Developer",
-    company: "GD SOFT",
-    product: "GD SOFT",
-    productUrl: "https://gdsoft.info",
-    current: false,
-    tags: ["Spring Boot", "Java", "React", "Hibernate", "MySQL"],
-  },
 ];
 
 export default function Experience() {

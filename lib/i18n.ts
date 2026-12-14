@@ -53,14 +53,6 @@ export const i18n = {
             "Optymalizacja przetwarzania dużych wolumenów",
           ],
         },
-        {
-          description: "Aplikacje webowe w Spring Boot + React. Agile/Scrum.",
-          points: [
-            "Projektowanie backendu i frontendu",
-            "Optymalizacja kodu i baz danych",
-            "Praca zespołowa w Agile/Scrum",
-          ],
-        },
       ],
     },
     projects: {
@@ -163,14 +155,6 @@ export const i18n = {
             "Web scraping tools for public document retrieval",
             "Data validation and standardization",
             "Optimization for large-volume data processing",
-          ],
-        },
-        {
-          description: "Web applications with Spring Boot + React. Agile/Scrum workflow.",
-          points: [
-            "Backend and frontend design",
-            "Code and database optimization",
-            "Team collaboration in Agile/Scrum",
           ],
         },
       ],
